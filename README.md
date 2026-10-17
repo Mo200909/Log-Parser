@@ -1,4 +1,4 @@
-# IP Traffic Anomaly Detector
+# Log Parser
 
 Parses IP addresses from a log file, counts frequency, and flags IPs above a threshold as anomalous.
 
