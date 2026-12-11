@@ -12,10 +12,10 @@ Parses IP addresses from a log file, counts frequency, and flags IPs above a thr
 ## Usage
 
 ```bash
-python script.py
+python "Log parser.py"
 ```
 
-Requires a file named `log(anomaly).txt` in the same directory (hardcoded in `__main__`).
+Reads `Anomaly.txt` in the same directory (hardcoded in `__main__`).
 
 ## Output files
 
@@ -27,7 +27,7 @@ Requires a file named `log(anomaly).txt` in the same directory (hardcoded in `__
 ## Config
 
 - `anomaly_threshold` (default `20`) — change in the `analyze_traffic()` call.
-- Input filename is hardcoded (`log(anomaly).txt`) — no CLI args.
+- Input filename is hardcoded (`Anomaly.txt`) — no CLI args.
 
 ## Known gaps
 

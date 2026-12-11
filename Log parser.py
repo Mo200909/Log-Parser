@@ -75,5 +75,5 @@ def analyze_traffic(input_csv="output.csv", anomaly_threshold=20):
 
 
 if __name__ == '__main__':
-    write_csv(count(reader('log(anomaly).txt')))
+    write_csv(count(reader('Anomaly.txt')))
     analyze_traffic('output.csv', anomaly_threshold=20)
